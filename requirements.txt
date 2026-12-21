@@ -1,0 +1,5 @@
+streamlit==1.67.0
+tavily-python==0.8.5
+python-dotenv==1.2.4
+ollama==0.6.3
+langgraph==1.2.24
